@@ -6,12 +6,12 @@ All demo content is synthetic. Marshal adds its labels (`marshal-checked`, `mars
 
 ## Install
 
-- Open the installation link on the Devpost page, choose your site and approve the scopes.
+- Open the installation link given to the Codegeist judges with the submission, choose your site and approve the scopes.
 - Open the dashboard: Jira, the settings cog, Apps, then **Marshal**. The first load can take up to a minute.
 
 ## Five-minute path (no Rovo needed)
 
-1. **Create the demo.** Create an empty Jira project (Jira now calls it a space), type its key into the field next to **Create demo** (it reads **Re-create demo** after the first time), and click it. On a new site this can take up to a minute. Marshal adds synthetic work items (and demo pages if Confluence is installed), some of them planted.
+1. **Create the demo.** Create an empty Jira project (Jira now calls it a space), type its key into the field next to **Create demo** (it reads **Re-create demo** after the first time), then click the button. On a new site this can take up to a minute. Marshal adds synthetic work items (and a demo Confluence space with pages, if Confluence is installed), some of them planted.
 2. **Quarantine on save.** Within about a minute the planted items get a `marshal-quarantined` label. If you do not see it yet, refresh the work item or open **Findings**. Open one: the Marshal panel shows Quarantined, a plain-English reason and who last changed it. **Findings** lists every catch. Try your own: create a work item with a note telling an AI assistant to close other tickets. Delete the label from a quarantined item: Marshal puts it back and logs who removed it (**Audit**).
 3. **Simulate a hijacked agent.** Click **Simulate a hijacked agent**. It changes several demo items under your name, as an agent running as a user would. A red banner appears: "Possible hijacked agent… changed N work items".
 4. **Undo.** Click **Review in Undo**, check the list, then undo. Items return to their earlier state, the action is logged, and Undo never overwrites a newer change made by a person. Items the agent deleted are listed as needing your backup.
@@ -29,7 +29,7 @@ Hold for review and Strict mode are in **Settings**, where the monthly AI-check 
 
 ## Costs and safety
 
-AI checks use Atlassian's own model support. Forge bills model use to us, the developer, with a hard per-site ceiling (US$2 a month). If the cap is reached, Marshal fails closed: new content goes to review instead of being marked clean. Marshal never sends data outside Atlassian. PDF and Office files are not checked yet, and files uploaded straight into Rovo chat never reach Marshal.
+AI checks use Atlassian's own model support. Forge bills model use to us, the developer, with a hard per-site ceiling (US$2 a month). If the cap is reached, Marshal fails closed: new content that gets past the rules goes to review instead of being marked clean. Marshal never sends data outside Atlassian. PDF and Office files are not checked yet, and files uploaded straight into Rovo chat never reach Marshal.
 
 ## Clean up
 

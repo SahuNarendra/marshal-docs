@@ -18,8 +18,8 @@ Built for Atlassian Codegeist 2026 (Apps for Specialized Industries; bonus: Best
 ## Links
 
 - Demo video: https://youtu.be/QI305lsZQYU
-- Devpost: [Devpost project link]
-- Install: use the installation link on the Devpost page
+- Devpost: https://devpost.com/software/marshal-for-jira-and-confluence
+- Install: the installation link is provided to the Codegeist judges with the submission
 
 ## In this repository
 
